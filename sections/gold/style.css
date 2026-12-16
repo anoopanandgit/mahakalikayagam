@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+:root{--cream:#f8f1df;--saffron:#ec692c;--gold:#f5c44f;--deep:#3b160c}
+html,body{margin:0;min-height:100%;background:var(--cream)}
+body{font-family:"Noto Sans Malayalam",sans-serif}
+.wealth-hero{position:relative;isolation:isolate;width:min(100%,1774px);aspect-ratio:2/1;min-height:620px;margin:0 auto;overflow:hidden;background:var(--cream);box-shadow:0 18px 65px #321a0d1a}
+.background-art{position:absolute;inset:0;z-index:-5;background:url("assets/goddess-background-clean.jpg") center/100% 100% no-repeat;transform:scale(1.012);animation:sceneDrift 24s ease-in-out infinite alternate;will-change:transform}
+.left-copy-wash{position:absolute;inset:0;z-index:-3;pointer-events:none;background:linear-gradient(90deg,#fbf6e9 0%,#fbf6e9 39%,#fbf6e9f0 45%,#fbf6e9b8 51%,#fbf6e900 61%)}
+.golden-atmosphere{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 73% 58%,#ffd45b1e,transparent 36%),radial-gradient(ellipse at 35% 20%,#fff9d888,transparent 38%);animation:glow 8s ease-in-out infinite alternate}
+.foreground-copy{position:absolute;z-index:5;left:6%;top:7%;width:35%;height:86%;display:flex;flex-direction:column;color:#29221b}
+.date{margin:0 0 12% 7%;width:88%;text-align:center;font-size:clamp(13px,1.22vw,22px);font-weight:800;line-height:1.5;color:#1e1b17}
+.date p{margin:0;white-space:nowrap}
+.date span{display:inline-block;width:clamp(18px,2vw,36px);height:clamp(7px,.85vw,14px);background:#f18b52;vertical-align:middle;margin:0 5px}
+.eyebrow{margin:0;color:#e36c32;font-family:"Noto Serif Malayalam",serif;font-size:clamp(20px,2vw,35px);font-style:italic;line-height:1.45}
+h1{margin:0;color:#e96326;font-family:"Noto Serif Malayalam",serif;font-size:clamp(32px,3.2vw,57px);font-weight:800;line-height:1.35}
+.ornament{display:flex;align-items:center;gap:13px;height:34px;color:#d88942;font-size:20px}
+.ornament i{height:1px;flex:1;background:linear-gradient(90deg,transparent,#d99a53)}
+.ornament i:last-child{background:linear-gradient(90deg,#d99a53,transparent)}
+.description{font-family:"Noto Serif Malayalam",serif;font-size:clamp(10px,.9vw,15px);line-height:1.8;color:#29231d}
+.description p{margin:0 0 6px}
+.description .emphasis{font-weight:800;color:#322217}
+.prayer{margin-top:auto;margin-left:-2%;width:108%;padding:13px 18px 11px;border-radius:48px;background:linear-gradient(110deg,#39180d,#5b270c);border:1px solid #e5b44b;box-shadow:0 5px 20px #4a210b25;color:#fff6df;text-align:center;font-family:"Noto Serif Malayalam",serif;font-size:clamp(11px,1vw,18px);line-height:1.65}
+.prayer p{margin:0}.prayer strong{display:block;color:#ffc34c}
+.gold-rain{position:absolute;z-index:4;inset:0;width:100%;height:100%;pointer-events:none}
+.gold-glints{position:absolute;z-index:4;left:65%;top:42%;width:22%;height:38%;pointer-events:none;background:radial-gradient(circle at 50% 45%,#fff4a899 0 1px,transparent 3px),radial-gradient(circle at 25% 66%,#ffe08b99 0 1px,transparent 3px),radial-gradient(circle at 72% 78%,#fff5c899 0 1px,transparent 3px);background-size:45px 52px,61px 67px,55px 59px;animation:glintPulse 2.8s ease-in-out infinite alternate;mix-blend-mode:screen}
+.motion-toggle{position:absolute;z-index:10;right:18px;top:18px;display:flex;gap:8px;align-items:center;padding:9px 13px;border:1px solid #b99b5d99;border-radius:30px;background:#fff9e9d9;color:#493a25;font:500 11px "Noto Sans Malayalam",sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+.motion-toggle:hover{background:#fff}
+.wealth-hero.paused *{animation-play-state:paused!important}
+@keyframes sceneDrift{from{transform:scale(1.012) translate3d(0,0,0)}to{transform:scale(1.045) translate3d(-.3%,.2%,0)}}
+@keyframes glow{from{opacity:.55}to{opacity:1}}
+@keyframes glintPulse{from{opacity:.25;transform:scale(.96)}to{opacity:.95;transform:scale(1.04)}}
+@media(max-width:900px){
+ .wealth-hero{aspect-ratio:auto;min-height:920px}
+ .background-art{background-size:auto 100%;background-position:62% center}
+ .left-copy-wash{background:linear-gradient(180deg,#fbf6e9 0%,#fbf6e9f5 45%,#fbf6e9a6 60%,transparent 77%)}
+ .foreground-copy{left:6%;top:5%;width:58%;height:91%}
+ .date{margin:0 0 10% 0;width:100%}
+ .description{font-size:clamp(11px,1.4vw,14px)}
+ .prayer{margin-bottom:4%}
+}
+@media(max-width:560px){
+ .wealth-hero{min-height:1050px}
+ .background-art{background-size:auto 74%;background-position:65% 100%;background-repeat:no-repeat;background-color:var(--cream)}
+ .left-copy-wash{background:linear-gradient(180deg,#fbf6e9 0%,#fbf6e9 49%,#fbf6e9dd 60%,transparent 78%)}
+ .foreground-copy{left:7%;top:5%;width:86%;height:92%}
+ .date{font-size:13px;margin-bottom:8%}
+ .eyebrow{font-size:20px}h1{font-size:35px}
+ .description{font-size:11px;line-height:1.75}
+ .prayer{width:100%;margin:12px 0 2%;font-size:12px}
+ .gold-rain{inset:0}
+ .gold-glints{left:45%;top:67%;width:48%;height:25%}
+ .motion-toggle{top:auto;bottom:12px;right:12px}
+}
+@media(prefers-reduced-motion:reduce){.wealth-hero *,.wealth-hero *:before,.wealth-hero *:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}

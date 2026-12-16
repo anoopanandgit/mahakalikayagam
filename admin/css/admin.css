@@ -1,0 +1,471 @@
+:root {
+    --primary: #1A1A1A;
+    /* Rich Black */
+    --secondary: #BFA06F;
+    /* Soft Gold */
+    --accent: #E0B753;
+    /* Gold Highlight */
+    --bg: #F9F9F9;
+    /* Very Light Gray */
+    --text-dark: #212121;
+    --text-light: #ffffff;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text-dark);
+}
+
+.navbar-dark {
+    background: var(--primary) !important
+}
+
+.brand-square {
+    width: 30px;
+    height: 30px;
+    background: var(--secondary);
+    display: inline-block;
+    border-radius: 4px
+}
+
+.sidebar {
+    background: #fff;
+    border-right: 1px solid rgba(0, 0, 0, 0.05);
+    min-height: 80vh
+}
+
+.list-group-item {
+    border: 0;
+    padding: 0.9rem 1.25rem
+}
+
+.list-group-item.active,
+.list-group-item:hover {
+    background: linear-gradient(90deg, var(--accent), var(--secondary));
+    color: var(--text-light)
+}
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary)
+}
+
+.btn-outline-primary {
+    color: var(--primary);
+    border-color: var(--primary)
+}
+
+.card {
+    border-radius: 8px
+}
+
+.footer {
+    background: transparent
+}
+
+/* Small improvements */
+.table thead th {
+    font-weight: 600;
+    color: var(--text-dark)
+}
+
+.badge.bg-warning {
+    background: var(--accent);
+    color: var(--primary)
+}
+
+.badge.bg-secondary {
+    background: var(--secondary);
+    color: var(--text-light)
+}
+
+/* Login page improvements */
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    background: var(--bg)
+}
+
+.login-card {
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(26, 26, 26, 0.12);
+    overflow: hidden
+}
+
+.login-card .card-footer {
+    background: transparent;
+    border-top: 1px solid rgba(0, 0, 0, 0.04)
+}
+
+.login-brand .brand-square {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    background: linear-gradient(180deg, var(--secondary), var(--accent));
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 8px 20px rgba(224, 183, 83, 0.18)
+}
+
+.login-brand h4 {
+    margin-top: 0.4rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary)
+}
+
+.login-brand p {
+    color: rgba(33, 33, 33, 0.6);
+    margin-bottom: 0
+}
+
+.form-control.form-control-lg {
+    padding: 0.75rem 0.9rem;
+    border-radius: 8px
+}
+
+.btn-primary.btn-lg {
+    padding: 0.6rem 1.1rem;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(26, 26, 26, 0.08)
+}
+
+/* Sidebar submenu styles */
+.sidebar .submenu .list-group-item {
+    padding-left: 2.5rem;
+    border-left: 0;
+    border-right: 0
+}
+
+.sidebar .list-group-item {
+    border-left: 0;
+    border-right: 0
+}
+
+.sidebar .list-group-item .bi {
+    font-size: 1.05rem
+}
+
+.sidebar .list-group-item[aria-expanded="true"] .bi-chevron-down {
+    transform: rotate(180deg)
+}
+
+.sidebar .mt-3.ms-2 {
+    padding-left: 0.6rem
+}
+
+.sidebar a.text-danger {
+    color: var(--text-dark)
+}
+
+.sidebar a.text-danger .bi {
+    color: var(--primary)
+}
+
+/* Mobile Sidebar Toggle Styles */
+@media (max-width: 991.98px) {
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 280px;
+        height: 100vh;
+        z-index: 1050;
+        background: #fff;
+        transition: left 0.3s ease-in-out;
+        overflow-y: auto;
+        padding-top: 1rem;
+        box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+        display: none;
+    }
+
+    .sidebar.show {
+        left: 0;
+        display: block;
+    }
+
+    .sidebar-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1040;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    }
+
+    .sidebar-overlay.show {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .sidebar-nav {
+        margin-top: 0 !important;
+    }
+}
+
+/* Desktop - keep sidebar visible */
+@media (min-width: 992px) {
+    .sidebar {
+        display: block !important;
+    }
+}
+
+/* Color picker component styles */
+.colorpicker {
+    border: 1px solid #e9ecef;
+    padding: 16px;
+    border-radius: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    max-width: 520px;
+    background: #fff;
+    margin-top: 0.5rem;
+}
+.colorpicker .color-swatch {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 1px solid #ced4da;
+    box-shadow: inset 0 0 0 1px rgba(0,0,0,0.02);
+    flex: 0 0 56px;
+}
+.colorpicker .color-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+.colorpicker .color-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+.colorpicker .color-input {
+    height: 40px;
+    width: 64px;
+    padding: 0;
+    border: none;
+    background: none;
+}
+.colorpicker .color-hex {
+    border: 1px solid #ced4da;
+    padding: 8px 10px;
+    border-radius: 4px;
+    width: 120px;
+    font-family: monospace;
+}
+.colorpicker .color-label { font-weight: 600; margin-bottom: 4px; }
+.colorpicker .is-invalid { border-color: #dc3545; }
+
+/* Hover-delete overlay styles */
+.hoverdelete-wrap {
+    position: relative;
+    display: inline-block;
+    line-height: 0;
+}
+.hoverdelete-wrap img.hoverdelete {
+    display: block;
+}
+.hoverdelete-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    opacity: 0;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+    visibility: hidden;
+    padding: 0.35rem 0.75rem;
+    border-radius: 0.25rem;
+    pointer-events: auto;
+    z-index: 10;
+}
+.hoverdelete-wrap:hover .hoverdelete-btn {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+.homam_pooja{
+   /* font-family: 'Manjari', sans-serif; */
+    font-family: 'Anek Malayalam', sans-serif;
+}
+
+.booking-details-dialog {
+    width: min(960px, calc(100% - 2rem));
+    max-width: none;
+}
+
+.booking-details-modal {
+    overflow: hidden;
+    border: 0;
+    border-radius: 14px;
+    box-shadow: 0 1.25rem 3rem rgba(26, 26, 26, 0.2);
+}
+
+.booking-details-header {
+    padding: 1.25rem 1.5rem;
+    color: var(--text-light);
+    background: var(--primary);
+    border-bottom: 3px solid var(--secondary);
+}
+
+.booking-details-header .modal-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.booking-details-header .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.booking-details-eyebrow,
+.booking-section-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--secondary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.booking-details-body {
+    display: grid;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    background: #f7f7f5;
+}
+
+.booking-details-top {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(240px, 0.8fr);
+    gap: 1rem;
+    align-items: stretch;
+}
+
+.booking-summary-card,
+.booking-receipt-card,
+.booking-detail-card {
+    min-width: 0;
+    padding: 1.25rem;
+    background: #fff;
+    border: 1px solid rgba(33, 33, 33, 0.08);
+    border-radius: 10px;
+}
+
+.booking-homam-title {
+    margin: 0 0 1.25rem;
+    color: var(--primary);
+    font-family: 'Baloo Chettan 2', cursive;
+    font-size: 1.65rem;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.booking-contact-list {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.booking-contact-item {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    min-width: 0;
+}
+
+.booking-contact-item i {
+    flex: 0 0 1.1rem;
+    margin-top: 0.1rem;
+    color: var(--secondary);
+    text-align: center;
+}
+
+.booking-contact-item p,
+.booking-detail-value {
+    min-width: 0;
+    margin: 0;
+    color: #151515;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.booking-receipt-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.booking-receipt-image {
+    display: block;
+    width: 100%;
+    max-height: 360px;
+    margin: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.booking-extra-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.booking-detail-card--wide {
+    grid-column: 1 / -1;
+}
+
+.booking-message {
+    white-space: pre-wrap;
+}
+
+.booking-amount {
+    color: var(--primary);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.booking-details-modal .modal-footer {
+    padding: 0.9rem 1.5rem;
+    background: #fff;
+    border-top: 1px solid rgba(33, 33, 33, 0.08);
+}
+
+@media (max-width: 575.98px) {
+    .booking-details-dialog {
+        width: calc(100% - 1rem);
+    }
+
+    .booking-details-body {
+        gap: 0.85rem;
+        padding: 1rem;
+    }
+
+    .booking-details-top {
+        grid-template-columns: minmax(0, 1fr) minmax(120px, 0.8fr);
+        gap: 0.65rem;
+    }
+
+    .booking-summary-card,
+    .booking-receipt-card,
+    .booking-detail-card {
+        padding: 0.85rem;
+    }
+
+    .booking-homam-title {
+        font-size: 1.3rem;
+    }
+
+    .booking-extra-details {
+        gap: 0.65rem;
+    }
+}

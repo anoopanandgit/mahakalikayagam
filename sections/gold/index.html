@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f1df">
+<title>സമ്പത്തിന് മഹാകാളികായാഗം</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;500;600;700;800&family=Noto+Serif+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wealth-hero" id="wealthHero">
+  <div class="background-art" aria-hidden="true"></div>
+  <div class="left-copy-wash" aria-hidden="true"></div>
+  <div class="golden-atmosphere" aria-hidden="true"></div>
+
+  <!-- Gold stream is animated independently over the goddess's blessing stream. -->
+  <canvas id="goldRain" class="gold-rain" aria-hidden="true"></canvas>
+  <div class="gold-glints" id="goldGlints" aria-hidden="true"></div>
+
+  <section class="foreground-copy">
+    <div class="date">
+      <p>2027 മെയ് 11 മുതൽ 20 വരെ </p>
+      <p><span></span> 1202 മേടം 28 മുതൽ ഇടവം 6 വരെ <span></span></p>
+    </div>
+
+    <div class="copy-content">
+      <p class="eyebrow">സമ്പത്തിന്</p>
+      <h1>മഹാകാളികായാഗം</h1>
+      <div class="ornament" aria-hidden="true"><i></i> ❖ <i></i></div>
+      <div class="description">
+        <p>പൗർണ്ണമിക്കാവിലെ ബാല ത്രിപുര സുന്ദരി ദേവിക്ക് ഭക്തർ മക്കളെ പോലെയാണ്.
+ഭക്തരുടെ നന്മയാണ് അമ്മ ആഗ്രഹിക്കുന്നത്.</p>
+<p>നല്ല മനസുള്ളവരെ,
+ശുദ്ധമായ പ്രാർത്ഥനയുള്ളവരെ
+അമ്മ സമ്പത്തിനുടമകളാക്കും.</p><p> ഇവിടെ
+സിംഹം വാഹനമായ പഞ്ചമുഖ ഗണപതിയുടേയും, മൂഷിക വാഹനമാക്കിയ ലക്ഷ്മി ഗണപതിയുടേയും,സമ്പത്തിനുടമയായ കുബേര ഭഗവാന്റേയും മുന്നിൽ നടക്കുന്ന മഹാകാളികായാഗത്തിൽ പങ്കെടുക്കുന്ന ഭക്തർക്ക് ധനധാന്യ സമൃദ്ധി ഉണ്ടാകും.</p><p>
+ഓരോ ഭക്തരും മഹാകാളികാ യാഗത്തിൽ പങ്കെടുത്ത് ദക്ഷിണ സമർപ്പിച്ച് പ്രാർത്ഥിച്ചാൽ സാമ്പത്തിക ഉന്നമനം ഉണ്ടാകും.</p>
+      </div>
+    </div>
+
+    <!-- <div class="prayer">
+      <p>പ്രാർത്ഥന ആത്മാർത്ഥതയും ആത്മസമർപ്പണവും നിറഞ്ഞതാകട്ടെ.</p>
+      <strong>എന്നാലേ, ഫലം കിട്ടൂ...</strong>
+    </div> -->
+  </section>
+
+  <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false">
+    <span class="icon">Ⅱ</span><span class="label">ആനിമേഷൻ നിർത്തുക</span>
+  </button>
+</main>
+<script src="animation.js"></script>
+
+<script>
+(() => {
+ const id = "gold";
+ const send = () => {
+   const height = Math.max(document.documentElement.scrollHeight, document.body ? document.body.scrollHeight : 0);
+   parent.postMessage({type:"mahakali-section-height", id, height}, "*");
+ };
+ addEventListener("load", () => { send(); setTimeout(send,250); setTimeout(send,900); });
+ addEventListener("resize", send);
+ if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.documentElement);
+})();
+</script>
+
+</body>
+</html>

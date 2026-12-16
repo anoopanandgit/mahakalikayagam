@@ -1,0 +1,6 @@
+[07-Dec-2026 11:15:45 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in C:\xampp\htdocs\mahakaliyagam\booking\pay.php:53
+Stack trace:
+#0 C:\xampp\htdocs\mahakaliyagam\booking\pay.php(53): mysqli->prepare('INSERT INTO `up...')
+#1 C:\xampp\htdocs\mahakaliyagam\booking\pay.php(14): payments(Object(mysqli), 'anoop 123 anand', '+91654464', 'anoop@gmail.com', 'starrr', 'addresscity, jl...', 'sadsafsafsfs', '1000', '\xE0\xB4\x85\xE0\xB4\xB7\xE0\xB5\x8D\xE0\xB4\x9F\xE0\xB4\xB2...', 'Gemini_Generate...')
+#2 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\booking\pay.php on line 53

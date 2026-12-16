@@ -1,0 +1,74 @@
+*{box-sizing:border-box}
+:root{--ivory:#f8f3e6;--orange:#e85d24;--deep:#164c3d;--gold:#e8b64c}
+html,body{margin:0;min-height:100%;background:var(--ivory)}
+body{font-family:"Noto Sans Malayalam",sans-serif}
+.ritual-hero{position:relative;isolation:isolate;width:min(100%,1774px);aspect-ratio:2/1;min-height:620px;margin:0 auto;overflow:hidden;background:var(--ivory);box-shadow:0 18px 65px #1e34251c}
+.scene-background{position:absolute;inset:0;z-index:-5;background:url("assets/background-clean-preview.jpg") center/100% 100% no-repeat;transform:scale(1.015);animation:slowScene 24s ease-in-out infinite alternate;will-change:transform}
+.left-wash{position:absolute;inset:0;z-index:-3;background:linear-gradient(90deg,#fbf7ed 0%,#fbf7ed 34%,#fbf7edf5 40%,#fbf7edc9 46%,#fbf7ed00 57%);pointer-events:none}
+.sun-rays{position:absolute;z-index:-2;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,#fff6cf77,transparent 40%);animation:rayPulse 9s ease-in-out infinite alternate}
+.copy-layer{position:absolute;z-index:5;left:5.5%;top:6.2%;width:37%;height:88%;display:flex;flex-direction:column;color:#25231e}
+.date-block{margin-left:8%;margin-bottom:9%;font-weight:800;font-size:clamp(13px,1.23vw,22px);line-height:1.45;color:#171916;text-align:center;width:88%}
+.date-block p{margin:0;white-space:nowrap}
+.date-block span{display:inline-block;width:clamp(18px,2.3vw,40px);height:clamp(7px,.8vw,14px);background:#f28b50;vertical-align:middle;margin:0 5px}
+.intro-copy{max-width:100%}
+.eyebrow{margin:0;color:#d84e32;font-family:"Noto Serif Malayalam",serif;font-size:clamp(19px,1.9vw,34px);font-style:italic;line-height:1.45}
+h1{margin:0;color:var(--orange);font-family:"Noto Serif Malayalam",serif;font-size:clamp(31px,3.2vw,57px);line-height:1.35;font-weight:800;letter-spacing:-.4px}
+.ornament{display:flex;align-items:center;gap:12px;color:#e77b42;font-size:21px;height:32px}
+.ornament i{height:1px;flex:1;background:linear-gradient(90deg,transparent,#e68c55)}
+.ornament i:last-child{background:linear-gradient(90deg,#e68c55,transparent)}
+.description{font-family:"Noto Serif Malayalam",serif;font-size:clamp(10px,.88vw,15px);line-height:1.78;color:#24231f}
+.description p{margin:0 0 5px}
+.description .highlight{font-weight:800;color:#29251f}
+.prayer-card{margin-top:auto;width:112%;margin-left:-3%;padding:13px 20px 12px;border-radius:60px;background:linear-gradient(105deg,#0d493a,#123f34);border:1px solid #e3b94d;box-shadow:0 6px 22px #143f3022;color:#fff9e9;text-align:center;font-family:"Noto Serif Malayalam",serif;font-size:clamp(11px,1.03vw,18px);line-height:1.65}
+.prayer-card p{margin:0}.prayer-card strong{display:block;color:#ffb323;font-size:1.08em}
+.temple-flag{position:absolute;z-index:3;left:51.3%;top:12.4%;width:8.5%;height:8%;transform-origin:3% 10%;pointer-events:none}
+.temple-flag svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 2px 2px #44210c44)}
+.flag-fabric{transform-origin:5px 15px;animation:flagRipple 2.7s ease-in-out infinite}
+.flag-fold{transform-origin:5px 15px;animation:flagRipple 2.7s ease-in-out infinite reverse}
+.flag-shadow{transform-origin:5px 15px;animation:flagRipple 2.7s ease-in-out infinite}
+.river-layer{position:absolute;z-index:2;left:43%;top:43%;width:57%;height:57%;overflow:hidden;pointer-events:none;mix-blend-mode:screen;mask-image:linear-gradient(180deg,transparent 0%,#000 9%,#000 90%,transparent 100%)}
+.river-ripple{position:absolute;left:-30%;width:160%;height:2px;border-radius:50%;background:linear-gradient(90deg,transparent,#e7fff0a8 14%,#fff5c7 24%,#b8f7f2aa 39%,transparent 57%,#fff4c977 75%,transparent);filter:blur(.65px);opacity:.7}
+.ripple-one{top:26%;animation:waterFlow 10s linear infinite}
+.ripple-two{top:49%;width:180%;opacity:.55;animation:waterFlow 14s linear infinite reverse}
+.ripple-three{top:72%;width:150%;opacity:.5;animation:waterFlow 12s linear infinite}
+.river-glimmer{position:absolute;inset:-20%;background:linear-gradient(105deg,transparent 22%,#fff8d51c 35%,#eaffff70 40%,#fff2c833 44%,transparent 53%,#fff6d733 65%,transparent 73%);animation:glimmer 8s ease-in-out infinite}
+.river-current{position:absolute;inset:0;background:repeating-linear-gradient(174deg,transparent 0 21px,#e8fff022 22px 23px,transparent 24px 45px);opacity:.6;animation:currentMove 13s linear infinite}
+.falling-leaves{position:absolute;inset:0;z-index:4;overflow:hidden;pointer-events:none}
+.leaf{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:calc(var(--size)*.62);border-radius:0 100% 0 100%;background:linear-gradient(135deg,#e2ed81,#86b63e 55%,#3f7833);box-shadow:0 2px 4px #263a1b33;opacity:0;animation:leafFall var(--duration) var(--delay) linear infinite}
+.leaf:after{content:"";position:absolute;left:48%;top:7%;height:88%;width:1px;background:#f5f7bd;transform:rotate(35deg)}
+.motion-button{position:absolute;z-index:10;right:18px;top:18px;display:flex;gap:8px;align-items:center;padding:9px 13px;border:1px solid #b2a68199;border-radius:30px;background:#fffdf0dc;color:#3c4a3a;font:500 11px "Noto Sans Malayalam",sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+.motion-button:hover{background:#fff}
+.ritual-hero.paused *{animation-play-state:paused!important}
+@keyframes slowScene{from{transform:scale(1.015) translate3d(0,0,0)}to{transform:scale(1.05) translate3d(-.4%,.25%,0)}}
+@keyframes rayPulse{from{opacity:.45}to{opacity:.9}}
+@keyframes flagRipple{0%,100%{transform:skewY(0deg) scaleX(1)}25%{transform:skewY(5deg) scaleX(.96)}55%{transform:skewY(-4deg) scaleX(1.03)}80%{transform:skewY(3deg) scaleX(.98)}}
+@keyframes waterFlow{from{transform:translateX(0) scaleX(1)}to{transform:translateX(-22%) scaleX(1.06)}}
+@keyframes glimmer{0%{transform:translateX(-50%)}60%,100%{transform:translateX(55%)}}
+@keyframes currentMove{from{background-position:0 0}to{background-position:0 190px}}
+@keyframes leafFall{0%{opacity:0;transform:translate3d(0,-10px,0) rotate(0deg) scale(.7)}10%{opacity:.95}45%{transform:translate3d(35px,110px,0) rotate(155deg) scale(1)}85%{opacity:.8}100%{opacity:0;transform:translate3d(95px,280px,0) rotate(340deg) scale(.65)}}
+@media(max-width:900px){
+ .ritual-hero{aspect-ratio:auto;min-height:900px}
+ .scene-background{background-size:auto 100%;background-position:58% center}
+ .left-wash{background:linear-gradient(180deg,#fbf7ed 0%,#fbf7edf5 43%,#fbf7ed9c 58%,transparent 74%)}
+ .copy-layer{left:6%;top:5%;width:58%;height:90%}
+ .date-block{margin:0 0 10% 0;width:100%}
+ .description{font-size:clamp(11px,1.4vw,14px)}
+ .prayer-card{width:110%;margin-bottom:4%}
+ .temple-flag{left:52%;top:12%;width:11%}
+ .river-layer{left:32%;top:48%;width:68%;height:48%}
+}
+@media(max-width:560px){
+ .ritual-hero{min-height:1050px}
+ .scene-background{background-size:auto 73%;background-position:62% 100%;background-repeat:no-repeat;background-color:#f8f3e6}
+ .left-wash{background:linear-gradient(180deg,#fbf7ed 0%,#fbf7ed 48%,#fbf7eddf 58%,transparent 76%)}
+ .copy-layer{left:7%;top:5%;width:86%;height:92%}
+ .date-block{font-size:13px;margin-bottom:8%}
+ .eyebrow{font-size:20px}
+ h1{font-size:35px}
+ .description{font-size:11px;line-height:1.75}
+ .prayer-card{width:100%;margin:12px 0 2%;font-size:12px}
+ .temple-flag{left:48%;top:49%;width:15%;height:7%}
+ .river-layer{left:8%;top:68%;width:92%;height:31%}
+ .motion-button{top:auto;bottom:12px;right:12px}
+}
+@media(prefers-reduced-motion:reduce){.ritual-hero *,.ritual-hero *:before,.ritual-hero *:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}

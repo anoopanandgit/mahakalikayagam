@@ -1,0 +1,846 @@
+[21-Jan-2026 08:41:21 Europe/Berlin] Database connection failed: Unknown column 'center_id' in 'field list'
+[21-Jan-2026 16:47:39 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:55) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 16
+[21-Jan-2026 18:48:14 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:55) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 16
+[21-Jan-2026 18:48:53 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:6) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 16
+[21-Jan-2026 18:49:13 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:6) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 16
+[21-Jan-2026 19:11:46 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:6) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 16
+[21-Jan-2026 19:12:21 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:1) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 16
+[21-Jan-2026 19:12:34 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:1) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 16
+[21-Jan-2026 19:15:35 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:1) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 14
+[21-Jan-2026 19:18:06 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:1) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 14
+[21-Jan-2026 19:18:32 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\bike\admin\includes\header.php:1) in C:\xampp\htdocs\bike\admin\functions\functions.php on line 15
+[17-Feb-2026 15:59:30 Asia/Kolkata] PHP Warning:  Undefined array key "main_image" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 101
+[17-Feb-2026 15:59:30 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\functions\functions.php on line 101
+[17-Feb-2026 15:59:30 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\bike\admin\functions\functions.php:189
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(189): mysqli_stmt->bind_param('isssssssssss', '1', 'Dominar', 'Ab', '2025', '400', '4', '12', '10', 'Manual', '45', 'fi', '')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(103): createModels(Object(mysqli), 'Dominar', '1', 'Ab', '2025', '400', '4', '12', '10', 'Manual', '45', 'fi', '')
+#2 C:\xampp\htdocs\bike\admin\models_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 189
+[17-Feb-2026 16:05:22 Asia/Kolkata] PHP Warning:  Undefined array key "main_image" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 101
+[17-Feb-2026 16:05:22 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\functions\functions.php on line 101
+[17-Feb-2026 16:05:22 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\bike\admin\functions\functions.php:189
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(189): mysqli_stmt->bind_param('isssssssssss', '1', 'Dominar', 'Ab', '2025', '400', '4', '12', '10', 'Manual', '45', 'fi', '')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(103): createModels(Object(mysqli), 'Dominar', '1', 'Ab', '2025', '400', '4', '12', '10', 'Manual', '45', 'fi', NULL)
+#2 C:\xampp\htdocs\bike\admin\models_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 189
+[17-Feb-2026 16:11:32 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\bike\admin\functions\functions.php:189
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(189): mysqli_stmt->bind_param('isssssssssss', '1', 'Dominar', 'Ab', '2025', '400', '4', '12', '10', 'Manual', '45', 'fi', '1771324892.jpg')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(103): createModels(Object(mysqli), 'Dominar', '1', 'Ab', '2025', '400', '4', '12', '10', 'Manual', '45', 'fi', 'dominar.jpg')
+#2 C:\xampp\htdocs\bike\admin\models_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 189
+[18-Feb-2026 17:23:16 Asia/Kolkata] PHP Warning:  Undefined variable $brand in C:\xampp\htdocs\bike\admin\models_edit.php on line 15
+[18-Feb-2026 17:23:16 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 15
+[18-Feb-2026 17:27:31 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'st' in where clause is ambiguous in C:\xampp\htdocs\bike\admin\functions\functions.php:231
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(231): mysqli->prepare('SELECT brands.b...')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(112): singleModel(Object(mysqli), '5')
+#2 C:\xampp\htdocs\bike\admin\models_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 231
+[18-Feb-2026 18:34:31 Asia/Kolkata] PHP Warning:  Undefined array key "model_id" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 110
+[18-Feb-2026 18:36:29 Asia/Kolkata] PHP Warning:  Undefined array key "model_id" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 110
+[18-Feb-2026 18:37:17 Asia/Kolkata] PHP Warning:  Undefined array key "model_id" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 110
+[18-Feb-2026 18:37:42 Asia/Kolkata] PHP Warning:  Undefined array key "model_id" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 110
+[19-Feb-2026 11:49:36 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Cannot use [] for reading in C:\xampp\htdocs\bike\admin\functions\functions.php:106
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\models_create.php(4): require()
+#1 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 106
+[19-Feb-2026 12:35:18 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Cannot use [] for reading in C:\xampp\htdocs\bike\admin\functions\functions.php:106
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\models_create.php(4): require()
+#1 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 106
+[19-Feb-2026 13:16:02 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 249
+[19-Feb-2026 13:16:02 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 250
+[19-Feb-2026 13:16:02 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 249
+[19-Feb-2026 13:16:02 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 250
+[19-Feb-2026 13:16:02 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 249
+[19-Feb-2026 13:16:02 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 250
+[19-Feb-2026 13:26:48 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 249
+[19-Feb-2026 13:26:48 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 250
+[19-Feb-2026 13:26:48 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 249
+[19-Feb-2026 13:26:48 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 250
+[19-Feb-2026 13:26:48 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 249
+[19-Feb-2026 13:26:48 Asia/Kolkata] PHP Warning:  Undefined variable $other_image in C:\xampp\htdocs\bike\admin\functions\functions.php on line 250
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 14
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 19
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 43
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 49
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 54
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 60
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 65
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 71
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 89
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 93
+[20-Feb-2026 11:31:24 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\bike\admin\models_edit.php on line 98
+[20-Feb-2026 11:52:49 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column count doesn't match value count at row 1 in C:\xampp\htdocs\bike\admin\functions\functions.php:240
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(240): mysqli->prepare('INSERT INTO `mo...')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(107): createModels(Object(mysqli), 'Dominar', '1', 'Abcd', '2025', '400', '4', '12', '10', 'Manual', '45', 'fi', 'Red', 'dominar.jpg', Array, '245000')
+#2 C:\xampp\htdocs\bike\admin\models_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 240
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "main_image" in C:\xampp\htdocs\bike\admin\models_edit.php on line 14
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 19
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "variant_name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 43
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "launch_year" in C:\xampp\htdocs\bike\admin\models_edit.php on line 49
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "engine_cc" in C:\xampp\htdocs\bike\admin\models_edit.php on line 54
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "engine_type" in C:\xampp\htdocs\bike\admin\models_edit.php on line 60
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "max_power" in C:\xampp\htdocs\bike\admin\models_edit.php on line 65
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "max_torque" in C:\xampp\htdocs\bike\admin\models_edit.php on line 71
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "transmission" in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "transmission" in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "mileage" in C:\xampp\htdocs\bike\admin\models_edit.php on line 89
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "fuel_type" in C:\xampp\htdocs\bike\admin\models_edit.php on line 93
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "color" in C:\xampp\htdocs\bike\admin\models_edit.php on line 98
+[20-Feb-2026 12:00:28 Asia/Kolkata] PHP Warning:  Undefined array key "price" in C:\xampp\htdocs\bike\admin\models_edit.php on line 103
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "main_image" in C:\xampp\htdocs\bike\admin\models_edit.php on line 14
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 19
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "variant_name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 43
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "launch_year" in C:\xampp\htdocs\bike\admin\models_edit.php on line 49
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "engine_cc" in C:\xampp\htdocs\bike\admin\models_edit.php on line 54
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "engine_type" in C:\xampp\htdocs\bike\admin\models_edit.php on line 60
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "max_power" in C:\xampp\htdocs\bike\admin\models_edit.php on line 65
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "max_torque" in C:\xampp\htdocs\bike\admin\models_edit.php on line 71
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "transmission" in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "transmission" in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "mileage" in C:\xampp\htdocs\bike\admin\models_edit.php on line 89
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "fuel_type" in C:\xampp\htdocs\bike\admin\models_edit.php on line 93
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "color" in C:\xampp\htdocs\bike\admin\models_edit.php on line 98
+[20-Feb-2026 12:03:42 Asia/Kolkata] PHP Warning:  Undefined array key "price" in C:\xampp\htdocs\bike\admin\models_edit.php on line 103
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "main_image" in C:\xampp\htdocs\bike\admin\models_edit.php on line 14
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 19
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 25
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "variant_name" in C:\xampp\htdocs\bike\admin\models_edit.php on line 43
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "launch_year" in C:\xampp\htdocs\bike\admin\models_edit.php on line 49
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "engine_cc" in C:\xampp\htdocs\bike\admin\models_edit.php on line 54
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "engine_type" in C:\xampp\htdocs\bike\admin\models_edit.php on line 60
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "max_power" in C:\xampp\htdocs\bike\admin\models_edit.php on line 65
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "max_torque" in C:\xampp\htdocs\bike\admin\models_edit.php on line 71
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "transmission" in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "transmission" in C:\xampp\htdocs\bike\admin\models_edit.php on line 77
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "mileage" in C:\xampp\htdocs\bike\admin\models_edit.php on line 89
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "fuel_type" in C:\xampp\htdocs\bike\admin\models_edit.php on line 93
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "color" in C:\xampp\htdocs\bike\admin\models_edit.php on line 98
+[20-Feb-2026 12:03:44 Asia/Kolkata] PHP Warning:  Undefined array key "price" in C:\xampp\htdocs\bike\admin\models_edit.php on line 103
+[20-Feb-2026 12:12:04 Asia/Kolkata] PHP Warning:  Undefined variable $modelimages in C:\xampp\htdocs\bike\admin\models_edit.php on line 133
+[20-Feb-2026 12:12:04 Asia/Kolkata] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\bike\admin\models_edit.php on line 133
+[20-Feb-2026 12:28:57 Asia/Kolkata] PHP Warning:  Undefined array key "me" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 152
+[20-Feb-2026 21:08:59 Asia/Kolkata] PHP Warning:  Undefined array key "price" in C:\xampp\htdocs\bike\admin\featured_models.php on line 50
+[20-Feb-2026 21:08:59 Asia/Kolkata] PHP Warning:  Undefined array key "price" in C:\xampp\htdocs\bike\admin\featured_models.php on line 50
+[20-Feb-2026 21:08:59 Asia/Kolkata] PHP Warning:  Undefined array key "price" in C:\xampp\htdocs\bike\admin\featured_models.php on line 50
+[20-Feb-2026 21:08:59 Asia/Kolkata] PHP Warning:  Undefined array key "price" in C:\xampp\htdocs\bike\admin\featured_models.php on line 50
+[21-Feb-2026 13:34:14 Asia/Kolkata] PHP Warning:  Undefined array key "images" in C:\xampp\htdocs\bike\admin\banner_create.php on line 49
+[21-Feb-2026 16:02:04 Asia/Kolkata] PHP Warning:  Undefined array key "banner_id" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 177
+[21-Feb-2026 16:30:13 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 198
+[21-Feb-2026 16:45:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'st' in where clause is ambiguous in C:\xampp\htdocs\bike\admin\functions\functions.php:612
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(612): mysqli->prepare('SELECT brands.b...')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(213): singleBrandBanner(Object(mysqli), '4')
+#2 C:\xampp\htdocs\bike\admin\brandBanner_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 612
+[23-Feb-2026 12:28:45 Asia/Kolkata] PHP Warning:  Undefined array key "bbid" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 205
+[23-Feb-2026 12:39:43 Asia/Kolkata] PHP Warning:  Undefined array key "bbid" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 205
+[23-Feb-2026 12:39:43 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\bike\admin\functions\functions.php:650
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(650): mysqli_stmt->bind_param('si', 'Abcd', '')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(208): updateBrandBanner('Abcd', '', '', Object(mysqli))
+#2 C:\xampp\htdocs\bike\admin\brandBanner_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 650
+[23-Feb-2026 12:40:14 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\bike\admin\functions\functions.php:650
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(650): mysqli_stmt->bind_param('si', 'Abcd', '5')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(208): updateBrandBanner('Abcd', '', '5', Object(mysqli))
+#2 C:\xampp\htdocs\bike\admin\brandBanner_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 650
+[24-Feb-2026 12:27:29 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 35
+[24-Feb-2026 12:27:29 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\bike\admin\testdrive.php on line 36
+[24-Feb-2026 12:27:29 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 35
+[24-Feb-2026 12:27:29 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\bike\admin\testdrive.php on line 36
+[24-Feb-2026 12:27:29 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 35
+[24-Feb-2026 12:27:29 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\bike\admin\testdrive.php on line 36
+[24-Feb-2026 12:27:48 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 35
+[24-Feb-2026 12:27:48 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\bike\admin\testdrive.php on line 36
+[24-Feb-2026 12:27:48 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 35
+[24-Feb-2026 12:27:48 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\bike\admin\testdrive.php on line 36
+[24-Feb-2026 12:27:48 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 35
+[24-Feb-2026 12:27:48 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\bike\admin\testdrive.php on line 36
+[24-Feb-2026 12:28:36 Asia/Kolkata] PHP Warning:  Undefined array key "model_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 37
+[24-Feb-2026 12:28:36 Asia/Kolkata] PHP Warning:  Undefined array key "model_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 37
+[24-Feb-2026 12:28:36 Asia/Kolkata] PHP Warning:  Undefined array key "model_name" in C:\xampp\htdocs\bike\admin\testdrive.php on line 37
+[27-Feb-2026 15:21:26 Asia/Kolkata] PHP Warning:  Undefined array key "requirement" in C:\xampp\htdocs\bike\admin\careers_list.php on line 46
+[27-Feb-2026 15:21:26 Asia/Kolkata] PHP Warning:  Undefined array key "vacancy" in C:\xampp\htdocs\bike\admin\careers_list.php on line 47
+[27-Feb-2026 15:21:26 Asia/Kolkata] PHP Warning:  Undefined array key "requirement" in C:\xampp\htdocs\bike\admin\careers_list.php on line 46
+[27-Feb-2026 15:21:26 Asia/Kolkata] PHP Warning:  Undefined array key "vacancy" in C:\xampp\htdocs\bike\admin\careers_list.php on line 47
+[27-Feb-2026 15:21:26 Asia/Kolkata] PHP Warning:  Undefined array key "requirement" in C:\xampp\htdocs\bike\admin\careers_list.php on line 46
+[27-Feb-2026 15:21:26 Asia/Kolkata] PHP Warning:  Undefined array key "vacancy" in C:\xampp\htdocs\bike\admin\careers_list.php on line 47
+[28-Feb-2026 10:58:09 Asia/Kolkata] PHP Warning:  Undefined array key "uid" in C:\xampp\htdocs\bike\admin\dashboard.php on line 8
+[02-Mar-2026 05:46:47 Europe/Berlin] Database connection failed: MySQL server has gone away
+[23-Apr-2026 07:15:26 Europe/Berlin] Database connection failed: No connection could be made because the target machine actively refused it
+[24-Apr-2026 06:44:24 Europe/Berlin] Database connection failed: MySQL server has gone away
+[23-May-2026 13:38:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ') VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,NOW(),NOW(),0,?,?,?,?,?,?,?,?)' at line 1 in C:\xampp\htdocs\bike\admin\functions\functions.php:407
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(407): mysqli->prepare('INSERT INTO `mo...')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(120): createModels(Object(mysqli), 'Abcd', '3', '', '2025', '', '', '', '', 'Automatic', '', '', 'Red', '1771498744.webp', Array, '245000', 'some', '144kw', '250', '200', '100', 'led', 'great', '12')
+#2 C:\xampp\htdocs\bike\admin\models_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 407
+[23-May-2026 13:39:10 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\bike\admin\functions\functions.php:408
+Stack trace:
+#0 C:\xampp\htdocs\bike\admin\functions\functions.php(408): mysqli_stmt->bind_param('isssssssssssss', '3', 'Abcd', '', '2025', '', '', '', '', 'Automatic', '', '', 'Red', '245000', '1779523750.webp', 'some', '144kw', '250', '200', '100', 'led', 'great', '12')
+#1 C:\xampp\htdocs\bike\admin\functions\functions.php(120): createModels(Object(mysqli), 'Abcd', '3', '', '2025', '', '', '', '', 'Automatic', '', '', 'Red', '1771498744.webp', Array, '245000', 'some', '144kw', '250', '200', '100', 'led', 'great', '12')
+#2 C:\xampp\htdocs\bike\admin\models_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\bike\admin\functions\functions.php on line 408
+[25-Jul-2026 08:53:20 Europe/Berlin] Database connection failed: MySQL server has gone away
+[25-Jul-2026 08:53:44 Europe/Berlin] Database connection failed: No connection could be made because the target machine actively refused it
+[14-Aug-2026 11:04:55 Asia/Kolkata] PHP Warning:  Undefined array key "bane" in C:\xampp\htdocs\bike\admin\functions\functions.php on line 331
+[07-Sep-2026 08:15:57 Europe/Berlin] Database connection failed: MySQL server has gone away
+[31-Oct-2026 08:08:54 Europe/Berlin] Database connection failed: MySQL server has gone away
+[31-Oct-2026 08:09:00 Europe/Berlin] Database connection failed: No connection could be made because the target machine actively refused it
+[31-Oct-2026 12:54:49 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.models' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:431
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(431): mysqli->query('SELECT brands.b...')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(189): listModels(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\brands_list.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 431
+[31-Oct-2026 12:55:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.brands_banner' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:750
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(750): mysqli->query('SELECT brands.b...')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(223): listBrandBanners(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\brands_list.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 750
+[31-Oct-2026 12:55:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.contact' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:826
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(826): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(253): listEnquires(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\brands_list.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 826
+[31-Oct-2026 12:56:08 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.careers' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:903
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(903): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(276): listCareers(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\brands_list.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 903
+[31-Oct-2026 12:56:17 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.models' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:973
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(973): mysqli->query('SELECT brands.b...')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(312): listFeaturedModels(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\brands_list.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 973
+[31-Oct-2026 12:56:57 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.models' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:973
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(973): mysqli->query('SELECT brands.b...')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(312): listFeaturedModels(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\brands_list.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 973
+[31-Oct-2026 12:57:15 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listFeaturedModels() in C:\xampp\htdocs\futureeye\admin\functions\functions.php:312
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\brands_list.php(4): require()
+#1 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 312
+[31-Oct-2026 13:26:40 Asia/Kolkata] PHP Warning:  Undefined array key "image" in C:\xampp\htdocs\futureeye\admin\brands_edit.php on line 41
+[31-Oct-2026 14:58:38 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\section_image.php(52): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 15:24:03 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\section_image.php(52): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 15:24:22 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\section_image.php(52): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 15:24:46 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\section_image.php(49): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 15:25:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\section_image.php(49): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 15:25:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\section_image.php(49): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 15:27:54 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\scrolling.php(46): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 15:28:43 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.about_image' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:886
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(886): mysqli->query('SELECT * FROM `...')
+#1 C:\xampp\htdocs\futureeye\admin\scrolling.php(46): listSectionImages(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 886
+[31-Oct-2026 17:47:08 Asia/Kolkata] PHP Warning:  Undefined variable $section_image in C:\xampp\htdocs\futureeye\admin\scrolling_edit.php on line 14
+[31-Oct-2026 17:47:08 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\futureeye\admin\scrolling_edit.php on line 14
+[31-Oct-2026 17:47:14 Asia/Kolkata] PHP Warning:  Undefined variable $section_image in C:\xampp\htdocs\futureeye\admin\scrolling_edit.php on line 14
+[31-Oct-2026 17:47:14 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\futureeye\admin\scrolling_edit.php on line 14
+[31-Oct-2026 17:56:27 Asia/Kolkata] PHP Warning:  move_uploaded_file(../assets/main_banner/6ae5de73ee519.jpeg): Failed to open stream: No such file or directory in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 636
+[31-Oct-2026 17:56:27 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move &quot;C:\xampp\tmp\phpD9BC.tmp&quot; to &quot;../assets/main_banner/6ae5de73ee519.jpeg&quot; in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 636
+[31-Oct-2026 17:56:36 Asia/Kolkata] PHP Warning:  move_uploaded_file(../assets/main_banner/6ae5de7c74269.jpg): Failed to open stream: No such file or directory in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 636
+[31-Oct-2026 17:56:36 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move &quot;C:\xampp\tmp\phpFAF1.tmp&quot; to &quot;../assets/main_banner/6ae5de7c74269.jpg&quot; in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 636
+[02-Nov-2026 15:32:13 Asia/Kolkata] PHP Warning:  include(functions/functions/php): Failed to open stream: No such file or directory in C:\xampp\htdocs\futureeye\printer.php on line 3
+[02-Nov-2026 15:32:13 Asia/Kolkata] PHP Warning:  include(): Failed opening 'functions/functions/php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\futureeye\printer.php on line 3
+[02-Nov-2026 15:32:13 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listBrands() in C:\xampp\htdocs\futureeye\printer.php:46
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\futureeye\printer.php on line 46
+[02-Nov-2026 15:32:19 Asia/Kolkata] PHP Warning:  Undefined variable $total_models in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 20
+[02-Nov-2026 15:32:19 Asia/Kolkata] PHP Warning:  Undefined variable $total_enquiries in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 42
+[02-Nov-2026 15:32:19 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardModels in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[02-Nov-2026 15:32:19 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[02-Nov-2026 15:32:27 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.models' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:364
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(364): mysqli->query('SELECT brands.b...')
+#1 C:\xampp\htdocs\futureeye\admin\models_list.php(38): listModels(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 364
+[02-Nov-2026 15:36:38 Asia/Kolkata] PHP Warning:  include(functions/functions/php): Failed to open stream: No such file or directory in C:\xampp\htdocs\futureeye\printer.php on line 3
+[02-Nov-2026 15:36:38 Asia/Kolkata] PHP Warning:  include(): Failed opening 'functions/functions/php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\futureeye\printer.php on line 3
+[02-Nov-2026 15:36:38 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listBrands() in C:\xampp\htdocs\futureeye\printer.php:46
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\futureeye\printer.php on line 46
+[02-Nov-2026 15:36:55 Asia/Kolkata] PHP Fatal error:  Cannot redeclare createsuperAdmin() (previously declared in C:\xampp\htdocs\futureeye\admin\config\connection.php:34) in C:\xampp\htdocs\futureeye\admin\config\connection.php on line 66
+[02-Nov-2026 15:39:17 Asia/Kolkata] PHP Fatal error:  Cannot redeclare createsuperAdmin() (previously declared in C:\xampp\htdocs\futureeye\admin\config\connection.php:34) in C:\xampp\htdocs\futureeye\admin\config\connection.php on line 66
+[02-Nov-2026 15:39:25 Asia/Kolkata] PHP Fatal error:  Cannot redeclare createsuperAdmin() (previously declared in C:\xampp\htdocs\futureeye\admin\config\connection.php:34) in C:\xampp\htdocs\futureeye\admin\config\connection.php on line 66
+[02-Nov-2026 15:40:04 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '? and st=0 order by id desc' at line 1 in C:\xampp\htdocs\futureeye\functions\functions.php:23
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\functions\functions.php(23): mysqli->query('SELECT * FROM b...')
+#1 C:\xampp\htdocs\futureeye\printer.php(47): listBrands(Object(mysqli), 'Printers')
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\functions\functions.php on line 23
+[02-Nov-2026 15:42:32 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '? and st=0' at line 1 in C:\xampp\htdocs\futureeye\functions\functions.php:23
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\functions\functions.php(23): mysqli->query('SELECT * FROM b...')
+#1 C:\xampp\htdocs\futureeye\printer.php(47): listBrands(Object(mysqli), 'Printers')
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\functions\functions.php on line 23
+[02-Nov-2026 15:44:05 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Object of class mysqli_result could not be converted to string in C:\xampp\htdocs\futureeye\functions\functions.php:27
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\printer.php(47): listBrands(Object(mysqli), 'Printers')
+#1 {main}
+  thrown in C:\xampp\htdocs\futureeye\functions\functions.php on line 27
+[02-Nov-2026 15:44:45 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 48
+[02-Nov-2026 15:44:57 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 48
+[02-Nov-2026 15:45:46 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_result::get_assoc() in C:\xampp\htdocs\futureeye\functions\functions.php:27
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\printer.php(47): listBrands(Object(mysqli), 'Printers')
+#1 {main}
+  thrown in C:\xampp\htdocs\futureeye\functions\functions.php on line 27
+[02-Nov-2026 15:46:02 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_result::get_assoc() in C:\xampp\htdocs\futureeye\functions\functions.php:27
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\printer.php(47): listBrands(Object(mysqli), 'Printers')
+#1 {main}
+  thrown in C:\xampp\htdocs\futureeye\functions\functions.php on line 27
+[02-Nov-2026 15:47:18 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on array in C:\xampp\htdocs\futureeye\printer.php on line 48
+[02-Nov-2026 15:48:14 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 48
+[02-Nov-2026 15:48:44 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 48
+[02-Nov-2026 15:49:20 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 49
+[02-Nov-2026 15:49:23 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 49
+[02-Nov-2026 15:49:43 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 49
+[02-Nov-2026 15:54:32 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 49
+[02-Nov-2026 15:55:30 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 49
+[02-Nov-2026 15:55:49 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 49
+[02-Nov-2026 15:57:40 Asia/Kolkata] PHP Warning:  Undefined array key "message" in C:\xampp\htdocs\futureeye\includes\header.php on line 162
+[02-Nov-2026 15:57:40 Asia/Kolkata] PHP Warning:  Undefined array key "message" in C:\xampp\htdocs\futureeye\includes\header.php on line 162
+[02-Nov-2026 15:57:40 Asia/Kolkata] PHP Warning:  Undefined array key "message" in C:\xampp\htdocs\futureeye\includes\header.php on line 162
+[02-Nov-2026 16:00:11 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 59
+[02-Nov-2026 16:02:26 Asia/Kolkata] PHP Warning:  Undefined variable $category in C:\xampp\htdocs\futureeye\functions\functions.php on line 7
+[02-Nov-2026 16:02:26 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 59
+[02-Nov-2026 16:02:43 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 59
+[02-Nov-2026 16:05:12 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\printer.php on line 50
+[02-Nov-2026 16:09:28 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on array in C:\xampp\htdocs\futureeye\printer.php on line 50
+[02-Nov-2026 16:09:30 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on array in C:\xampp\htdocs\futureeye\printer.php on line 50
+[02-Nov-2026 16:27:39 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_result::fecth_assoc() in C:\xampp\htdocs\futureeye\index.php:13
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\futureeye\index.php on line 13
+[02-Nov-2026 16:27:54 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli_result::fecth_assoc() in C:\xampp\htdocs\futureeye\index.php:13
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\futureeye\index.php on line 13
+[02-Nov-2026 16:43:08 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.models' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:364
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(364): mysqli->query('SELECT brands.b...')
+#1 C:\xampp\htdocs\futureeye\admin\models_list.php(38): listModels(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 364
+[02-Nov-2026 17:52:41 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.models' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:375
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(375): mysqli->query('SELECT brands.b...')
+#1 C:\xampp\htdocs\futureeye\admin\products_list.php(38): listModels(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 375
+[02-Nov-2026 18:06:11 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '$list' at line 1 in C:\xampp\htdocs\futureeye\admin\functions\functions.php:340
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(340): mysqli->query('$list')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(217): listProducts(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\product_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 340
+[02-Nov-2026 18:06:55 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '$list' at line 1 in C:\xampp\htdocs\futureeye\admin\functions\functions.php:340
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(340): mysqli->query('$list')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(217): listProducts(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\products_list.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 340
+[02-Nov-2026 18:08:18 Asia/Kolkata] PHP Warning:  Undefined array key "created_at" in C:\xampp\htdocs\futureeye\admin\products_list.php on line 48
+[02-Nov-2026 18:08:18 Asia/Kolkata] PHP Warning:  Undefined array key "created_at" in C:\xampp\htdocs\futureeye\admin\products_list.php on line 48
+[02-Nov-2026 18:08:18 Asia/Kolkata] PHP Warning:  Undefined array key "created_at" in C:\xampp\htdocs\futureeye\admin\products_list.php on line 48
+[02-Nov-2026 18:08:18 Asia/Kolkata] PHP Warning:  Undefined array key "created_at" in C:\xampp\htdocs\futureeye\admin\products_list.php on line 48
+[02-Nov-2026 18:57:31 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\futureeye\admin\product_edit.php on line 48
+[03-Nov-2026 13:40:30 Asia/Kolkata] PHP Warning:  Undefined variable $total_models in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 20
+[03-Nov-2026 13:40:30 Asia/Kolkata] PHP Warning:  Undefined variable $total_enquiries in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 42
+[03-Nov-2026 13:40:30 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardModels in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 13:40:30 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 13:56:41 Asia/Kolkata] PHP Warning:  Undefined variable $total_models in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 20
+[03-Nov-2026 13:56:41 Asia/Kolkata] PHP Warning:  Undefined variable $total_enquiries in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 42
+[03-Nov-2026 13:56:41 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardModels in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 13:56:41 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 14:01:13 Asia/Kolkata] PHP Warning:  Undefined variable $total_models in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 20
+[03-Nov-2026 14:01:13 Asia/Kolkata] PHP Warning:  Undefined variable $total_enquiries in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 42
+[03-Nov-2026 14:01:13 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardModels in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 14:01:13 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 14:04:51 Asia/Kolkata] PHP Warning:  Undefined variable $total_enquiries in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 42
+[03-Nov-2026 14:04:51 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardModels in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 14:04:51 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 14:07:13 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'futureeye.banners' doesn't exist in C:\xampp\htdocs\futureeye\admin\functions\functions.php:810
+Stack trace:
+#0 C:\xampp\htdocs\futureeye\admin\functions\functions.php(810): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\futureeye\admin\functions\functions.php(175): countBanners(Object(mysqli))
+#2 C:\xampp\htdocs\futureeye\admin\dashboard.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\futureeye\admin\functions\functions.php on line 810
+[03-Nov-2026 14:07:24 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardModels in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 14:07:24 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 63
+[03-Nov-2026 14:11:54 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 65
+[03-Nov-2026 14:11:54 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 65
+[03-Nov-2026 14:11:54 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\futureeye\admin\dashboard.php on line 65
+[03-Nov-2026 14:59:56 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 14:59:56 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 15:01:24 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 15:01:24 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 15:04:01 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 15:04:01 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 15:04:12 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 15:04:12 Asia/Kolkata] PHP Warning:  Undefined array key "brand_id" in C:\xampp\htdocs\futureeye\printer.php on line 56
+[03-Nov-2026 15:09:13 Asia/Kolkata] PHP Warning:  Undefined array key "bid" in C:\xampp\htdocs\futureeye\product_list.php on line 46
+[03-Nov-2026 15:11:17 Asia/Kolkata] PHP Warning:  Undefined array key "bid" in C:\xampp\htdocs\futureeye\product_list.php on line 46
+[19-Nov-2026 15:26:20 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:271
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(271): mysqli->query('SELECT * FROM b...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(93): listBrands(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\index.php(6): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 271
+[19-Nov-2026 15:29:34 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:477
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(477): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(160): countBrands(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\index.php(6): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 477
+[19-Nov-2026 15:30:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:474
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(474): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(158): countBrands(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\index.php(6): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 474
+[19-Nov-2026 15:31:10 Asia/Kolkata] PHP Warning:  Undefined variable $total_products in C:\xampp\htdocs\canteen\admin\dashboard.php on line 20
+[19-Nov-2026 15:31:10 Asia/Kolkata] PHP Warning:  Undefined variable $total_brands in C:\xampp\htdocs\canteen\admin\dashboard.php on line 31
+[19-Nov-2026 15:31:10 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\canteen\admin\dashboard.php on line 42
+[19-Nov-2026 15:31:10 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:31:10 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:32:12 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:32:12 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:32:27 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:32:27 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:33:01 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:33:01 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:33:35 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:33:35 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:34:20 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:34:20 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:34:44 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:34:44 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:36:50 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:36:50 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:37:25 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:37:25 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:37:27 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:37:27 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:38:59 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:38:59 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:39:47 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:39:47 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:40:14 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:40:14 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:40:44 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:40:44 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:41:08 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:41:08 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:41:41 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:41:41 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:41:58 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:41:58 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:42:21 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:42:21 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:42:38 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:42:38 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:42:54 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[19-Nov-2026 15:42:54 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 15:38:54 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 15:38:54 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 15:42:11 Asia/Kolkata] PHP Warning:  move_uploaded_file(../images/banners/6b02bffb4a23e.jpg): Failed to open stream: No such file or directory in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 452
+[22-Nov-2026 15:42:11 Asia/Kolkata] PHP Warning:  move_uploaded_file(): Unable to move &quot;C:\xampp\tmp\php11AD.tmp&quot; to &quot;../images/banners/6b02bffb4a23e.jpg&quot; in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 452
+[22-Nov-2026 16:06:50 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listBrands() in C:\xampp\htdocs\canteen\admin\offer_list.php:40
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\offer_list.php on line 40
+[22-Nov-2026 16:07:42 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listBrands() in C:\xampp\htdocs\canteen\admin\offer_list.php:40
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\offer_list.php on line 40
+[22-Nov-2026 16:37:24 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\canteen\admin\offer_edit.php on line 33
+[22-Nov-2026 16:41:02 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:283
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(283): mysqli->prepare('UPDATE brands S...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(74): updateOffer('3', 'Snacks', 'Updatee', '6576', 'updation', 'Gemini_Generate...', Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\offer_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 283
+[22-Nov-2026 16:41:42 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of elements in the type definition string must match the number of bind variables in C:\xampp\htdocs\canteen\admin\functions\functions.php:284
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(284): mysqli_stmt->bind_param('ssssi', 'Updatee', 'updation', 'Snacks', '6576', 'output-image.pn...', '3')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(74): updateOffer('3', 'Snacks', 'Updatee', '6576', 'updation', 'output-image.pn...', Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\offer_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 284
+[22-Nov-2026 16:45:04 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:290
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(290): mysqli->prepare('DELETE FROM `br...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(88): deleteOffer('3', Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 290
+[22-Nov-2026 16:45:11 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:290
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(290): mysqli->prepare('DELETE FROM `br...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(88): deleteOffer('3', Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 290
+[22-Nov-2026 16:45:33 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:45:33 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:45:35 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:45:35 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:49:20 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:469
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(469): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(160): countOffers(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\dashboard.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 469
+[22-Nov-2026 16:50:12 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:469
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(469): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(160): countOffers(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\dashboard.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 469
+[22-Nov-2026 16:50:14 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:469
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(469): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(160): countOffers(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\dashboard.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 469
+[22-Nov-2026 16:50:15 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:469
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(469): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(160): countOffers(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\dashboard.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 469
+[22-Nov-2026 16:50:47 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:50:47 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:51:28 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:51:28 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:54:09 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:54:09 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:55:08 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardproducts in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 16:55:08 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\canteen\admin\dashboard.php on line 63
+[22-Nov-2026 17:02:49 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.products' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:303
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(303): mysqli->query('SELECT products...')
+#1 C:\xampp\htdocs\canteen\admin\dish_list.php(37): listProducts(Object(mysqli))
+#2 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 303
+[22-Nov-2026 17:28:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.products' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:302
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(302): mysqli->query('SELECT products...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(167): listDishes(Object(mysqli))
+#2 C:\xampp\htdocs\canteen\admin\dish_create.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 302
+[22-Nov-2026 17:29:02 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\ajax_brands.php:6
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\ajax_brands.php(6): mysqli->prepare('SELECT * FROM `...')
+#1 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\ajax_brands.php on line 6
+[22-Nov-2026 17:29:24 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listProducts() in C:\xampp\htdocs\canteen\admin\dish_list.php:37
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\dish_list.php on line 37
+[22-Nov-2026 17:34:27 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listProducts() in C:\xampp\htdocs\canteen\admin\dish_list.php:37
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\dish_list.php on line 37
+[22-Nov-2026 17:35:24 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listProducts() in C:\xampp\htdocs\canteen\admin\dish_list.php:37
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\dish_list.php on line 37
+[22-Nov-2026 17:36:21 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\canteen\admin\dish_list.php on line 45
+[22-Nov-2026 17:36:21 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\canteen\admin\dish_list.php on line 46
+[22-Nov-2026 17:37:01 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\canteen\admin\dish_list.php on line 45
+[22-Nov-2026 17:37:01 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\canteen\admin\dish_list.php on line 46
+[22-Nov-2026 17:37:18 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\canteen\admin\dish_list.php on line 46
+[22-Nov-2026 17:37:18 Asia/Kolkata] PHP Warning:  Undefined array key "brand_name" in C:\xampp\htdocs\canteen\admin\dish_list.php on line 47
+[22-Nov-2026 17:53:01 Asia/Kolkata] PHP Warning:  Undefined array key "pe" in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 191
+[22-Nov-2026 17:53:01 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.products' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:363
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(363): mysqli->prepare('SELECT products...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(192): singledish(Object(mysqli), NULL)
+#2 C:\xampp\htdocs\canteen\admin\dish_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 363
+[22-Nov-2026 17:53:07 Asia/Kolkata] PHP Warning:  Undefined array key "pe" in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 191
+[22-Nov-2026 17:53:07 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.products' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:363
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(363): mysqli->prepare('SELECT products...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(192): singledish(Object(mysqli), NULL)
+#2 C:\xampp\htdocs\canteen\admin\dish_edit.php(4): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 363
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Undefined array key "pe" in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 191
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 14
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 14
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 18
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 18
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 52
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 52
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 57
+[22-Nov-2026 17:55:31 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 57
+[22-Nov-2026 18:10:10 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\ajax_brands.php:6
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\ajax_brands.php(6): mysqli->prepare('SELECT * FROM `...')
+#1 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\ajax_brands.php on line 6
+[22-Nov-2026 18:10:27 Asia/Kolkata] PHP Warning:  Undefined array key "pd" in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 197
+[22-Nov-2026 18:10:27 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.products' doesn't exist in C:\xampp\htdocs\canteen\admin\functions\functions.php:369
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\functions\functions.php(369): mysqli->prepare('DELETE FROM `pr...')
+#1 C:\xampp\htdocs\canteen\admin\functions\functions.php(198): deletedish(Object(mysqli), NULL)
+#2 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 369
+[22-Nov-2026 18:10:53 Asia/Kolkata] PHP Warning:  Undefined array key "pd" in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 197
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 14
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 14
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 18
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 18
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 52
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 52
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 57
+[22-Nov-2026 18:13:25 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 57
+[22-Nov-2026 18:26:35 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 18
+[22-Nov-2026 18:26:35 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 18
+[22-Nov-2026 18:26:35 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 52
+[22-Nov-2026 18:26:35 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 52
+[22-Nov-2026 18:26:35 Asia/Kolkata] PHP Warning:  Undefined variable $singleproduct in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 57
+[22-Nov-2026 18:26:35 Asia/Kolkata] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 57
+[22-Nov-2026 18:28:42 Asia/Kolkata] PHP Warning:  Undefined array key "specifications" in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 57
+[22-Nov-2026 18:29:31 Asia/Kolkata] PHP Warning:  Undefined array key "specifications" in C:\xampp\htdocs\canteen\admin\dish_edit.php on line 59
+[22-Nov-2026 18:30:23 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\ajax_brands.php:6
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\ajax_brands.php(6): mysqli->prepare('SELECT * FROM `...')
+#1 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\ajax_brands.php on line 6
+[22-Nov-2026 18:30:49 Asia/Kolkata] PHP Warning:  Undefined array key "dish" in C:\xampp\htdocs\canteen\admin\functions\functions.php on line 180
+[23-Nov-2026 17:31:11 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\canteen\admin\dashboard.php on line 66
+[23-Nov-2026 17:31:37 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\ajax_brands.php:6
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\ajax_brands.php(6): mysqli->prepare('SELECT * FROM `...')
+#1 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\ajax_brands.php on line 6
+[23-Nov-2026 17:38:35 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\canteen\admin\dashboard.php on line 66
+[23-Nov-2026 17:38:35 Asia/Kolkata] PHP Warning:  Undefined array key "name" in C:\xampp\htdocs\canteen\admin\dashboard.php on line 66
+[23-Nov-2026 18:53:57 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\canteen\index.php on line 48
+[23-Nov-2026 18:53:57 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\canteen\index.php on line 48
+[23-Nov-2026 18:53:57 Asia/Kolkata] PHP Warning:  Undefined array key "description" in C:\xampp\htdocs\canteen\index.php on line 48
+[23-Nov-2026 19:07:09 Asia/Kolkata] PHP Warning:  Undefined array key "item" in C:\xampp\htdocs\canteen\index.php on line 104
+[23-Nov-2026 19:07:09 Asia/Kolkata] PHP Warning:  Undefined array key "item" in C:\xampp\htdocs\canteen\index.php on line 104
+[26-Nov-2026 11:12:26 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'canteen.brands' doesn't exist in C:\xampp\htdocs\canteen\admin\ajax_brands.php:6
+Stack trace:
+#0 C:\xampp\htdocs\canteen\admin\ajax_brands.php(6): mysqli->prepare('SELECT * FROM `...')
+#1 {main}
+  thrown in C:\xampp\htdocs\canteen\admin\ajax_brands.php on line 6
+[07-Dec-2026 11:25:03 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'mahakalikayagam.todays_offer' doesn't exist in C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php:219
+Stack trace:
+#0 C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php(219): mysqli->query('SELECT * FROM t...')
+#1 C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php(95): listOffers(Object(mysqli))
+#2 C:\xampp\htdocs\mahakaliyagam\admin\index.php(6): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php on line 219
+[07-Dec-2026 11:26:37 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'mahakalikayagam.todays_offer' doesn't exist in C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php:459
+Stack trace:
+#0 C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php(459): mysqli->query('SELECT COUNT(*)...')
+#1 C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php(160): countOffers(Object(mysqli))
+#2 C:\xampp\htdocs\mahakaliyagam\admin\index.php(6): require('C:\\xampp\\htdocs...')
+#3 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php on line 459
+[07-Dec-2026 11:36:04 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function countOffers() in C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php:160
+Stack trace:
+#0 C:\xampp\htdocs\mahakaliyagam\admin\index.php(6): require()
+#1 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\functions\functions.php on line 160
+[07-Dec-2026 11:36:56 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:36:56 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:36:56 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:36:56 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:36:56 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:38:41 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:38:41 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:38:41 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:38:41 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:38:41 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:38:53 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:38:53 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:38:53 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:38:53 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:38:53 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:39:11 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:39:11 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:39:11 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:39:11 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:39:11 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:40:20 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:40:21 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:40:21 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:40:21 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:40:21 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:40:59 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:40:59 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:40:59 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:40:59 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:40:59 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:41:12 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:41:12 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:41:12 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:41:12 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:41:12 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:41:19 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:41:19 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:41:19 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:41:19 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:41:19 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:41:45 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:41:45 Asia/Kolkata] PHP Warning:  Undefined variable $total_menu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 31
+[07-Dec-2026 11:41:45 Asia/Kolkata] PHP Warning:  Undefined variable $total_banners in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 42
+[07-Dec-2026 11:41:45 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:41:45 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:42:10 Asia/Kolkata] PHP Warning:  Undefined variable $total_offers in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 20
+[07-Dec-2026 11:42:10 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:42:10 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:42:18 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:42:18 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:42:27 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:42:27 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:43:05 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:43:05 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:43:23 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:43:23 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:43:48 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:43:48 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:44:28 Asia/Kolkata] PHP Warning:  Undefined variable $dashboardmenu in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 11:44:28 Asia/Kolkata] PHP Warning:  Attempt to read property "num_rows" on null in C:\xampp\htdocs\mahakaliyagam\admin\dashboard.php on line 63
+[07-Dec-2026 12:01:25 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listCareers() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:38
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 38
+[07-Dec-2026 12:01:43 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listCareers() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:38
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 38
+[07-Dec-2026 12:01:52 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listCareers() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:38
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 38
+[07-Dec-2026 12:02:07 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listCareers() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:38
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 38
+[07-Dec-2026 12:03:37 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listCareers() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:40
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 40
+[07-Dec-2026 12:04:24 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listCareers() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:42
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 42
+[07-Dec-2026 12:06:19 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listCareers() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:42
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 42
+[07-Dec-2026 12:15:06 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function listBookings() in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php:42
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 42
+[07-Dec-2026 12:30:16 Asia/Kolkata] PHP Warning:  Undefined array key "fullname" in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 57
+[07-Dec-2026 12:30:16 Asia/Kolkata] PHP Warning:  Undefined array key "message" in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 57
+[07-Dec-2026 12:30:16 Asia/Kolkata] PHP Warning:  Undefined array key "subject" in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 57
+[07-Dec-2026 12:30:16 Asia/Kolkata] PHP Warning:  Undefined array key "fullname" in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 57
+[07-Dec-2026 12:30:16 Asia/Kolkata] PHP Warning:  Undefined array key "message" in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 57
+[07-Dec-2026 12:30:16 Asia/Kolkata] PHP Warning:  Undefined array key "subject" in C:\xampp\htdocs\mahakaliyagam\admin\booking_list.php on line 57

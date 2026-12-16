@@ -1,0 +1,9 @@
+
+Ride mode
+Battery Capacity (kwh)
+Range IDC (Km)
+True Range (Km)
+Max Speed (km/h)
+Display 
+Gradeability 
+Motor power (KW)

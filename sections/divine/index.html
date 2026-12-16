@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f5e9">
+<title>അന്നപ്രസാദത്തിന് മഹാകാളികായാഗം</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;500;600;700;800&family=Noto+Serif+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="divine-hero" id="divineHero">
+  <div class="scene-bg" aria-hidden="true"></div>
+  <div class="copy-wash" aria-hidden="true"></div>
+  <div class="ambient-light" aria-hidden="true"></div>
+
+  <!-- Divine aura and blessing light are independent layers over the goddess artwork. -->
+  <div class="aura-ring" aria-hidden="true"></div>
+  <div class="halo-rays" aria-hidden="true"></div>
+  <div class="blessing-glow" aria-hidden="true"></div>
+  <canvas id="blessingParticles" class="blessing-particles" aria-hidden="true"></canvas>
+  <div class="light-sparkles" id="lightSparkles" aria-hidden="true"></div>
+
+  <section class="foreground-copy">
+    <div class="date-block">
+      <p>2027 മെയ് 11 മുതൽ 20 വരെ </p>
+      <p><span></span> 1202 മേടം 28 മുതൽ ഇടവം 6 വരെ <span></span></p>
+    </div>
+
+    <div class="main-copy">
+      <p class="eyebrow">അന്നപ്രസാദത്തിന്</p>
+      <h1>മഹാകാളികായാഗം</h1>
+      <div class="ornament" aria-hidden="true"><i></i> ❀ <i></i></div>
+
+      <div class="description">
+        <p>മഹാകാളികാ യാഗത്തിൽ പങ്കുചേരുന്ന ഭക്തർക്ക് ദേവിയുടെ അനുഗ്രഹവും നന്മയും ലഭിക്കട്ടെ.</p>
+        <p>ആത്മാർത്ഥമായ പ്രാർത്ഥനയോടെയും ഭക്തിയോടെയും ഈ പുണ്യകർമ്മത്തിൽ പങ്കുചേരാം.</p>
+        <p>നമ്മുടെ കുടുംബത്തിനും സമൂഹത്തിനും ഐശ്വര്യവും സമാധാനവും നിറയട്ടെ.</p>
+        <p class="emphasis">“അന്നം ബ്രഹ്മം, സേവനം മഹാപുണ്യം.”</p>
+        <p>അന്നപ്രസാദം ഭക്തിയുടെയും സമർപ്പണത്തിന്റെയും സ്നേഹത്തിന്റെയും പ്രതീകമാണ്.</p>
+        <p>ദേവിയുടെ തിരുസന്നിധിയിൽ ഒന്നുചേർന്ന് പ്രാർത്ഥിക്കാനും അനുഗ്രഹം നേടാനും ഏവരെയും സാദരം ക്ഷണിക്കുന്നു.</p>
+      </div>
+    </div>
+
+    <!-- <div class="prayer-card">
+      <p>പ്രാർത്ഥന ആത്മാർത്ഥതയും ആത്മസമർപ്പണവും നിറഞ്ഞതാകട്ടെ.</p>
+      <strong>എന്നാലേ, ഫലം കിട്ടൂ...</strong>
+    </div> -->
+  </section>
+
+  <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="false">
+    <span class="icon">Ⅱ</span><span class="label">ആനിമേഷൻ നിർത്തുക</span>
+  </button>
+</main>
+<script src="animation.js"></script>
+
+<script>
+(() => {
+ const id = "divine";
+ const send = () => {
+   const height = Math.max(document.documentElement.scrollHeight, document.body ? document.body.scrollHeight : 0);
+   parent.postMessage({type:"mahakali-section-height", id, height}, "*");
+ };
+ addEventListener("load", () => { send(); setTimeout(send,250); setTimeout(send,900); });
+ addEventListener("resize", send);
+ if ("ResizeObserver" in window) new ResizeObserver(send).observe(document.documentElement);
+})();
+</script>
+
+</body>
+</html>

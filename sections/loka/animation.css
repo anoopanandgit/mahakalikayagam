@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@300;400;500;600;700;800&family=Noto+Serif+Malayalam:wght@400;500;600;700&display=swap');
+
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#f8f5e9}
+body{font-family:"Noto Sans Malayalam",sans-serif}
+.poster-scene{
+  position:relative;isolation:isolate;width:100%;max-width:1728px;aspect-ratio:2/1;
+  min-height:540px;margin:0 auto;overflow:hidden;background:#f8f5e9;color:#1c211d;
+  box-shadow:0 18px 70px #1d2b211a
+}
+.artwork-layer{
+  position:absolute;inset:0;z-index:-4;background-image:url("assets/poster-artwork.png");
+  background-size:100% 100%;background-position:center;background-repeat:no-repeat;
+  transform:scale(1.015);animation:artworkBreath 16s ease-in-out infinite alternate;
+  will-change:transform
+}
+.light-layer{position:absolute;inset:0;z-index:-3;pointer-events:none;
+  background:linear-gradient(90deg,#fffdf7 0%,#fffdf7 34%,#fffdf700 53%),
+  radial-gradient(ellipse at 75% 12%,#fff7b933,transparent 42%);
+  animation:lightPulse 9s ease-in-out infinite alternate}
+.poster-copy{position:absolute;left:5.6%;top:5.5%;width:34.5%;height:88%;z-index:3}
+.event-date{margin:0 0 0 14%;font-size:clamp(13px,1.25vw,22px);font-weight:800;white-space:nowrap;color:#20231f}
+.event-malayalam-date{display:flex;align-items:center;gap:7px;margin:0 0 12.5% 14%;font-size:clamp(12px,1.2vw,21px);font-weight:800;white-space:nowrap;color:#242620}
+.event-malayalam-date span{display:inline-block;width:clamp(17px,2vw,35px);height:clamp(8px,.9vw,14px);background:#f28b55}
+.copy-main{margin-top:0}
+.eyebrow{margin:0;color:#e26d37;font-family:"Noto Serif Malayalam",serif;font-size:clamp(16px,1.75vw,30px);font-style:italic;line-height:1.5}
+h1{margin:0;color:#e86b2e;font-family:"Noto Serif Malayalam",serif;font-weight:800;font-size:clamp(28px,3.05vw,53px);line-height:1.35;letter-spacing:-.5px}
+.ornament{height:27px;display:flex;align-items:center;gap:12px;color:#e88b58;font-size:17px}
+.ornament:before,.ornament:after{content:"";height:1px;background:#e99a6d;flex:1}
+.body-copy{font-family:"Noto Serif Malayalam",serif;font-size:clamp(9px,.82vw,14px);line-height:1.68;color:#24231f}
+.body-copy p{margin:0 0 3px}
+.body-copy .emphasis{font-weight:800}
+.footer-message{position:absolute;z-index:4;right:5.3%;bottom:3.2%;width:39%;padding:13px 18px 15px;text-align:center;color:#fff8e9;background:linear-gradient(110deg,#123b31f2,#164b3cf5);border-top:2px solid #d5ad5c;box-shadow:0 8px 26px #10251d33;font-family:"Noto Serif Malayalam",serif;font-size:clamp(11px,1.12vw,19px);line-height:1.7;text-shadow:0 2px 8px #001a14}
+.footer-message p{margin:0}.footer-message strong{color:#ff8b28;font-size:1.08em}
+.footer-rule{display:block;width:82%;height:1px;margin:0 auto 8px;background:linear-gradient(90deg,transparent,#e7bd72,transparent)}
+.leaf-field{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
+.floating-leaf{position:absolute;width:var(--leaf-size,18px);height:var(--leaf-size,18px);left:var(--start-x);top:var(--start-y);opacity:0;
+  background:linear-gradient(135deg,#b5d36c 0%,#5c8a3b 48%,#264d34 100%);
+  border-radius:0 100% 0 100%;filter:drop-shadow(0 2px 2px #23351b44);
+  animation:leafFlight var(--duration,9s) var(--delay,0s) linear infinite;
+  transform-origin:center;will-change:transform,opacity}
+.floating-leaf:after{content:"";position:absolute;left:48%;top:8%;width:1px;height:88%;background:#e4edb9aa;transform:rotate(35deg)}
+.wind-lines{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.wind{position:absolute;display:block;height:2px;border-radius:50%;opacity:0;
+  background:linear-gradient(90deg,transparent,#fff8d5a8,transparent);filter:blur(.6px)}
+.hair-wind{left:67%;top:49%;width:12%;transform:rotate(-10deg);animation:hairBreeze 4.5s ease-in-out infinite}
+.hair-wind-two{left:68%;top:51%;width:10%;animation-delay:1.2s}
+.robe-wind{left:69%;top:70%;width:17%;height:3px;background:linear-gradient(90deg,transparent,#ffd18b99,#fff1cb66,transparent);animation:robeBreeze 5s ease-in-out infinite}
+.robe-wind-two{top:72%;width:14%;animation-delay:1.7s}
+.motion-toggle{position:absolute;right:18px;top:18px;z-index:8;display:flex;gap:8px;align-items:center;padding:9px 13px;border:1px solid #a9a08388;border-radius:30px;background:#fffdf0c9;color:#4b503e;font:500 11px "Noto Sans Malayalam",sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
+.motion-toggle:hover{background:#fff}
+.poster-scene.is-paused *{animation-play-state:paused!important}
+@keyframes artworkBreath{0%{transform:scale(1.015) translate3d(0,0,0)}100%{transform:scale(1.045) translate3d(-.35%,.2%,0)}}
+@keyframes lightPulse{0%{opacity:.55}100%{opacity:.95}}
+@keyframes leafFlight{
+  0%{opacity:0;transform:translate3d(0,0,0) rotate(0deg) scale(.7)}
+  12%{opacity:.9}
+  45%{transform:translate3d(70px,-65px,0) rotate(150deg) scale(1)}
+  78%{opacity:.85}
+  100%{opacity:0;transform:translate3d(190px,170px,0) rotate(390deg) scale(.65)}
+}
+@keyframes hairBreeze{0%,100%{opacity:0;transform:translateX(0) rotate(-10deg) scaleX(.65)}45%{opacity:.65;transform:translateX(18px) rotate(-5deg) scaleX(1.1)}}
+@keyframes robeBreeze{0%,100%{opacity:0;transform:translateX(0) rotate(7deg) scaleX(.6)}40%{opacity:.7;transform:translateX(24px) rotate(3deg) scaleX(1.1)}}
+@media(min-width:1729px){.poster-scene{max-width:1728px}}
+@media(max-width:900px){
+ .poster-scene{aspect-ratio:auto;min-height:900px}
+ .artwork-layer{background-size:auto 100%;background-position:62% center;opacity:.98}
+ .light-layer{background:linear-gradient(180deg,#fffdf7 0%,#fffdf7ed 40%,#fffdf733 68%,#001b1600 100%)}
+ .poster-copy{left:6%;top:5%;width:57%;height:auto}
+ .event-date,.event-malayalam-date{margin-left:0}
+ .event-malayalam-date{margin-bottom:14%}
+ .body-copy{font-size:clamp(10px,1.35vw,13px)}
+ .footer-message{right:4%;bottom:3%;width:54%;padding:10px 12px}
+ .hair-wind{left:67%;top:55%}.robe-wind{left:69%;top:73%}
+}
+@media(max-width:560px){
+ .poster-scene{min-height:1000px}
+ .artwork-layer{background-size:auto 78%;background-position:68% 100%;background-repeat:no-repeat;background-color:#fbf8ed}
+ .light-layer{background:linear-gradient(180deg,#fffdf7 0%,#fffdf7 46%,#fffdf7d9 56%,#fffdf700 76%)}
+ .poster-copy{left:7%;top:6%;width:86%;height:auto}
+ .event-date{font-size:13px}
+ .event-malayalam-date{font-size:12px;margin-bottom:8%}
+ .eyebrow{font-size:19px}
+ h1{font-size:34px}
+ .body-copy{font-size:11px;line-height:1.7;max-width:96%}
+ .ornament{height:21px}
+ .footer-message{bottom:2.5%;right:4%;width:92%;font-size:12px;padding:9px 10px}
+ .motion-toggle{top:auto;bottom:13px;right:12px;font-size:10px}
+ .hair-wind{left:58%;top:79%}.robe-wind{left:60%;top:88%}
+}
+@media(prefers-reduced-motion:reduce){
+ .poster-scene *, .poster-scene *:before,.poster-scene *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
+}

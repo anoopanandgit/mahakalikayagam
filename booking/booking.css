@@ -1,0 +1,596 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: #f4ede2;
+    color: #302014;
+    font-family: "Noto Sans Malayalam", sans-serif
+}
+
+.top {
+    height: 76px;
+    padding: 0 clamp(18px, 6vw, 90px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #1e110b;
+    color: #ead5b3
+}
+
+.top a {
+    color: inherit;
+    text-decoration: none
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font: 600 15px "Noto Serif Malayalam", serif
+}
+
+.brand:first-letter {
+    color: #d9a65f
+}
+
+.shell {
+    max-width: 1120px;
+    margin: 34px auto 80px;
+    padding: 0 22px
+}
+
+.back {
+    display: inline-block;
+    margin: 5px 0 25px;
+    color: #946235;
+    text-decoration: none;
+    font-size: 12px
+}
+
+.booking-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 38px;
+    align-items: start
+}
+
+.eyebrow {
+    font: 600 10px Arial, sans-serif;
+    letter-spacing: .18em;
+    color: #a06a37
+}
+
+.intro h1,
+.admin-title h1,
+.admin-login h1 {
+    font: 600 clamp(30px, 4vw, 46px) "Noto Serif Malayalam", serif;
+    margin: 12px 0;
+    color: #392315
+}
+
+.muted {
+    color: #806d59;
+    line-height: 1.9;
+    font-size: 13px
+}
+
+.homam-card {
+    margin-top: 34px;
+    padding: 30px;
+    background: linear-gradient(140deg, #2b190f, #53351e);
+    color: #f6e7cf;
+    border-radius: 16px;
+    box-shadow: 0 20px 45px #3d25151f
+}
+
+.homam-card small {
+    color: #d5b78c;
+    font-size: 11px
+}
+
+.homam-card h2 {
+    font: 600 25px/1.7 "Noto Serif Malayalam", serif;
+    margin: 14px 0
+}
+
+.homam-card .amount {
+    font: 600 30px Arial, sans-serif;
+    color: #efc27e
+}
+
+.homam-card p {
+    font-size: 11px;
+    color: #cdb99b
+}
+
+.secure-note {
+    margin-top: 20px;
+    color: #7c674f;
+    font-size: 11px
+}
+
+.form-card {
+    background: #fffdf8;
+    padding: clamp(22px, 4vw, 38px);
+    border: 1px solid #e3d5c1;
+    border-radius: 16px;
+    box-shadow: 0 18px 55px #55391b12
+}
+
+.form-card h2 {
+    font: 600 20px "Noto Serif Malayalam", serif;
+    margin: 0 0 24px
+}
+
+.form-card label {
+    display: block;
+    font-size: 11px;
+    color: #73583c;
+    margin: 0 0 16px
+}
+
+.form-card label b {
+    color: #b24a35
+}
+
+.form-card input,
+.form-card textarea {
+    width: 100%;
+    margin-top: 7px;
+    padding: 13px 14px;
+    border: 1px solid #dfd1bd;
+    border-radius: 8px;
+    background: #fffefa;
+    font: 13px "Noto Sans Malayalam", sans-serif;
+    color: #302014;
+    outline: none
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    border-color: #b17a42;
+    box-shadow: 0 0 0 3px #b17a4219
+}
+
+.form-card textarea {
+    resize: vertical
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px
+}
+
+.pay-button {
+    border: 0;
+    border-radius: 8px;
+    background: linear-gradient(110deg, #a56b37, #c18b4c);
+    color: white;
+    width: 100%;
+    padding: 16px 18px;
+    font: 600 13px "Noto Sans Malayalam", sans-serif;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.pay-button:disabled {
+    background: #b9aa98;
+    cursor: not-allowed
+}
+
+.terms,
+.hint {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #8c7a65
+}
+
+.notice {
+    padding: 12px 14px;
+    margin: 5px 0 16px;
+    border: 1px solid #e5c99d;
+    background: #fff5df;
+    color: #85591f;
+    border-radius: 8px;
+    font-size: 11px;
+    line-height: 1.8
+}
+
+#formMessage,
+.error {
+    color: #a33a2c;
+    font-size: 12px;
+    margin-top: 12px
+}
+
+.site-foot {
+    text-align: center;
+    padding: 26px;
+    background: #1e110b;
+    color: #bca27d;
+    font-size: 10px
+}
+
+.receipt-wrap {
+    max-width: 680px;
+    margin: 45px auto 70px;
+    padding: 0 18px
+}
+
+.receipt {
+    position: relative;
+    background: #fffefa;
+    border: 1px solid #e3d4bf;
+    padding: 36px 42px;
+    box-shadow: 0 20px 55px #4a2c1615
+}
+
+.receipt-head {
+    text-align: center;
+    border-bottom: 1px solid #e7d8c4;
+    padding-bottom: 20px
+}
+
+.seal {
+    margin: auto;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #b78348;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #a66b38;
+    font-size: 25px
+}
+
+.receipt-head p {
+    font: 600 18px "Noto Serif Malayalam", serif;
+    margin: 12px 0 5px
+}
+
+.receipt-head h1 {
+    font: 600 22px "Noto Serif Malayalam", serif;
+    margin: 0;
+    color: #9a6333
+}
+
+.receipt-head small {
+    font-size: 10px;
+    color: #806d59
+}
+
+.paid-stamp {
+    display: table;
+    margin: 20px auto;
+    padding: 6px 14px;
+    border: 1px solid #49815c;
+    color: #38764e;
+    border-radius: 30px;
+    font: 700 9px Arial;
+    letter-spacing: .12em
+}
+
+.receipt-code {
+    display: flex;
+    justify-content: space-between;
+    background: #f7f0e5;
+    padding: 13px 15px;
+    margin: 20px 0;
+    color: #72583d;
+    font-size: 11px
+}
+
+.receipt-code strong {
+    color: #382316
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee5d9;
+    font-size: 11px
+}
+
+.receipt-row span {
+    color: #806b54
+}
+
+.receipt-row strong {
+    text-align: right;
+    color: #3c2a1b;
+    max-width: 65%;
+    overflow-wrap: anywhere
+}
+
+.small-value {
+    font: 10px Arial
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 17px;
+    background: #2b1a10;
+    color: #f1dfc1
+}
+
+.total strong {
+    font: 700 23px Arial;
+    color: #f3c77f
+}
+
+.receipt-note {
+    font-size: 10px;
+    line-height: 1.9;
+    color: #826f59;
+    margin-top: 22px
+}
+
+.receipt-foot {
+    text-align: center;
+    border-top: 1px solid #e7d8c4;
+    padding-top: 17px;
+    margin-top: 20px;
+    color: #a07140;
+    font: 500 11px "Noto Serif Malayalam", serif
+}
+
+.receipt-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px
+}
+
+.receipt-actions button,
+.receipt-actions a {
+    border: 0;
+    border-radius: 7px;
+    background: #2b1a10;
+    color: #fff0d8;
+    padding: 13px 18px;
+    text-decoration: none;
+    font: 500 11px "Noto Sans Malayalam", sans-serif;
+    cursor: pointer
+}
+
+.admin-login {
+    max-width: 480px;
+    margin: 10vh auto;
+    padding: 0 18px
+}
+
+.admin-shell {
+    max-width: 1400px;
+    margin: 42px auto 80px;
+    padding: 0 24px
+}
+
+.admin-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: end
+}
+
+.admin-title>span {
+    font-size: 11px;
+    color: #876d4f
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 28px 0
+}
+
+.stats>div {
+    padding: 20px;
+    background: #fffdf8;
+    border: 1px solid #e3d5c1;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.stats small {
+    font-size: 10px;
+    color: #856e53
+}
+
+.stats strong {
+    font: 700 24px Arial;
+    color: #9d6839
+}
+
+.table-wrap {
+    overflow: auto;
+    background: #fffdf8;
+    border: 1px solid #e3d5c1;
+    border-radius: 12px
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 1000px
+}
+
+th,
+td {
+    padding: 14px 13px;
+    text-align: left;
+    border-bottom: 1px solid #eee5d9;
+    font-size: 11px;
+    vertical-align: top
+}
+
+th {
+    background: #2b1a10;
+    color: #f3dfc1;
+    font-weight: 500
+}
+
+td {
+    color: #4c3928
+}
+
+td small {
+    display: block;
+    color: #917b60;
+    margin-top: 5px;
+    max-width: 210px;
+    overflow-wrap: anywhere
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 8px;
+    border-radius: 20px;
+    font: 700 9px Arial
+}
+
+.status.paid {
+    background: #e3f2e7;
+    color: #277244
+}
+
+.status.created {
+    background: #fff1d8;
+    color: #936018
+}
+
+.status.failed {
+    background: #fae4e0;
+    color: #a23a2b
+}
+
+td a {
+    color: #9d6839
+}
+
+.admin-note {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #806d59;
+    margin-top: 18px
+}
+
+@media(max-width:800px) {
+    .booking-grid {
+        grid-template-columns: 1fr;
+        gap: 22px
+    }
+
+    .intro h1 {
+        font-size: 34px
+    }
+
+    .homam-card {
+        margin-top: 20px
+    }
+
+    .admin-title {
+        align-items: start;
+        flex-direction: column
+    }
+
+    .stats {
+        grid-template-columns: 1fr
+    }
+
+    .receipt {
+        padding: 26px 20px
+    }
+
+    .receipt-actions {
+        flex-direction: column
+    }
+
+    .two {
+        grid-template-columns: 1fr
+    }
+}
+
+.payment-qr-card {
+    display: grid;
+    grid-template-columns: clamp(88px, 30%, 150px) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(12px, 3vw, 24px);
+    margin-top: 0
+}
+
+.payment-qr-card .poojaqr {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+    padding: 6px;
+    background: #fff;
+    border-radius: 8px
+}
+
+.payment-qr-card p {
+    margin: 0;
+    color: #f6e7cf;
+    font-size: clamp(11px, 1.3vw, 14px);
+    line-height: 1.8
+}
+
+@media(max-width:600px) {
+    .payment-qr-card {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 14px;
+        padding: clamp(20px, 6vw, 28px);
+        text-align: center
+    }
+
+    .payment-qr-card .poojaqr {
+        width: clamp(160px, 55vw, 220px);
+        max-width: 100%;
+        padding: 8px
+    }
+
+    .payment-qr-card p {
+        text-align: center
+    }
+}
+
+@media print {
+    body {
+        background: white
+    }
+
+    .top,
+    .site-foot,
+    .receipt-actions {
+        display: none !important
+    }
+
+    .receipt-wrap {
+        margin: 0;
+        max-width: none;
+        padding: 0
+    }
+
+    .receipt {
+        box-shadow: none;
+        border: 0;
+        padding: 20px
+    }
+
+    .receipt-wrap {
+        break-inside: avoid
+    }
+}

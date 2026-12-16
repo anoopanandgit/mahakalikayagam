@@ -1,0 +1,22 @@
+CREATE TABLE bookings (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  booking_code VARCHAR(32) NOT NULL UNIQUE,
+  homam_slug VARCHAR(80) NOT NULL,
+  homam_name VARCHAR(255) NOT NULL,
+  amount_paise INT UNSIGNED NOT NULL,
+  currency CHAR(3) NOT NULL DEFAULT 'INR',
+  devotee_name VARCHAR(180) NOT NULL,
+  phone VARCHAR(30) NOT NULL,
+  email VARCHAR(190) NOT NULL,
+  address TEXT NULL,
+  nakshatra VARCHAR(100) NULL,
+  sankalpam TEXT NULL,
+  razorpay_order_id VARCHAR(100) NOT NULL UNIQUE,
+  razorpay_payment_id VARCHAR(100) NULL UNIQUE,
+  payment_status ENUM('created','paid','failed') NOT NULL DEFAULT 'created',
+  payment_signature VARCHAR(255) NULL,
+  created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  paid_at DATETIME NULL,
+  INDEX idx_payment_status (payment_status),
+  INDEX idx_created_at (created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
